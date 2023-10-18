@@ -27,7 +27,6 @@ storybook-static
 .eslintcache
 
 # local env files
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -55,3 +54,4 @@ scripts/dev/**
 
 # typescript
 *.tsbuildinfo
+config.bat

@@ -5,8 +5,8 @@
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
     "prepublishOnly": "pnpm run build",
     "test": "vitest --run",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"

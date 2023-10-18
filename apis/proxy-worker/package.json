@@ -14,7 +14,7 @@
   },
   "private": true,
   "scripts": {
-    "dev": "wrangler dev",
+    "dev": "node init && wrangler dev",
     "deploy": "wrangler publish"
   }
 }

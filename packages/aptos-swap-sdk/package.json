@@ -2,7 +2,7 @@
   "name": "@pancakeswap/aptos-swap-sdk",
   "license": "MIT",
   "version": "1.0.0",
-  "description": "🛠 An SDK for building applications on top of Pancakeswap Aptos.",
+  "description": "\ud83d\udee0 An SDK for building applications on top of Pancakeswap Aptos.",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
   "module": "dist/index.mjs",
@@ -20,8 +20,8 @@
   ],
   "scripts": {
     "lint": "eslint src",
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
     "test": "vitest --run",
     "prepublishOnly": "pnpm run build",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"

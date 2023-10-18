@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "analyze": "ANALYZE=true pnpm build",
-    "dev": "next dev -p 3002",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev -p 3002",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "test": "vitest --run",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf .next"

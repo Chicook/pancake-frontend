@@ -41,8 +41,8 @@
     "core/package.json"
   ],
   "scripts": {
-    "dev": "tsup --watch",
-    "build": "rm -rf dist && tsup",
+    "dev": "node init && tsup --watch",
+    "build": "node init && rm -rf dist && tsup",
     "test": "vitest --run",
     "prepublishOnly": "pnpm run build"
   },
